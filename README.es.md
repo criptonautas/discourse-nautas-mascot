@@ -45,6 +45,15 @@ Con *reducir movimiento* activado en el sistema, queda quieta y solo cambia de c
 
 **Admin → Apariencia → Temas → Instalar → Desde un repositorio git**, con la URL de este repo. Después se agrega como componente del tema principal. [Cómo instalar un componente de tema](https://meta.discourse.org/t/how-do-i-install-a-theme-or-theme-component/63682)
 
+## Archivos
+
+| Ruta | Contenido |
+|---|---|
+| `javascripts/discourse/lib/mascot-frames.js` | Los cuadros como trazos de píxeles (los genera `docs/frames.py`, no editar a mano) |
+| `javascripts/discourse/components/nautas-mascot.gjs` | Dibuja los cuadros y lee el foco, la escritura y el estado de la búsqueda |
+| `common/common.scss` | Qué cuadro se ve en cada estado, y las animaciones por pasos |
+| `docs/` | `frames.py`, la fuente del dibujo (grillas de 48×48); escribe los cuadros, el sprite SVG y la hoja de cuadros. El sprite trae además los cuadros `sit`, `scratch` y `smile` para las mascotas de [ghost-headline-theme-nautas](https://github.com/criptonautas/ghost-headline-theme-nautas); este componente no los muestra |
+
 ## Licencia
 
 Código: [MIT](LICENSE). El dibujo de anonist (los cuadros y `docs/`): [CC BY-NC-SA 4.0](CC-BY-NC-SA-4.0.txt), como el resto de los materiales de marca de Criptonautas.
